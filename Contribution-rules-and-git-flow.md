@@ -33,7 +33,6 @@
 
 ### Things to avoid in git
 
-- Avoid using the squash commits feature, it tends to bring conflicts especially when people are using other base branches
 - Do not use git force push
 - Do not merge your PRs unless your code has been reviewed by a code reviewer and the code reviewer has either approved your changes or accepted all the adjustments you have made upon their review.
 - Avoid merging other dependencies PRs into the ones you are working on to avoid having duplicate changes into two PRs in case a change is needed to be used in another.
