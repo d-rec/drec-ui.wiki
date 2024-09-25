@@ -1,7 +1,7 @@
 ### Branching
 
 - Before making any new changes make sure to go back to the `develop` branch pull and create a new branch from there
-- Make sure to follow the branch naming convention specified in the [Branching model](https://www.notion.so/Branching-model-c1f8f9686eef4d3594a8c1ca4955d451?pvs=21)
+- Make sure to follow the branch naming convention specified in the [Branching model](https://github.com/d-rec/drec-ui/wiki/Branching-model)
 - The `develop` branch is where developers work on
 - Always use the `develop` branch as the base branch of your pull requests
 - The `stage` branch has a public link that is used to show progress to the client
