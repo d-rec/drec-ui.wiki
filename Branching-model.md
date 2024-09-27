@@ -23,25 +23,25 @@ Used for deploying a release. Branches from, and merges back into, the developme
 Used for specific feature work or improvements. Generally branches from, and merges back into, the development branch, using pull requests.
 They should have the following prefix `ft/`
 
-- `ft/{FEATURE_NAME}`
+- `ft/feature-name`
 
 ### **Hotfix branch**
 
 Used to quickly fix a Production branch without interrupting changes in the development branch. In a Gitflow-based workflow, changes are usually merged into the production and development branches. 
 They should have the following prefix `ht/`
 
-- `ht/{BUG_NAME}`
+- `ht/hot-fix-name`
 
 ### **Bugfix**
 
 This branch is used to fix bugs which might be more intensive when it comes to the amount of changes to be done.
 They should start with the prefix `bg/`
 
-- `bg/{BUG_NAME}`
+- `bg/bug-name`
 
 ### **Release**
 
 Branch used for release tasks and long-term maintenance versions. They are branched from the development branch and then merged into the production branch.
 They should start with this prefix `rl/`
 
-- `rl/{VERSION}`
+- `rl/version`
