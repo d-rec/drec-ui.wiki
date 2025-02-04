@@ -13,7 +13,7 @@
 4. CSS class names: **`kebab-case`**
     - All CSS class names should be written in **`kebab-case**.`
     - Use lowercase letters and separate words with a hyphen.
-    - Example: `main-layout`
+    - Example: `**main-layout**`
 5. Variables, props and parameters names: **`camelCase`**
     - All variable names should be written in **`camelCase`**.
     - Start with a lowercase letter, and capitalize the first letter of each subsequent word.
@@ -33,7 +33,7 @@
 9. Test IDs: **`kebab-case`**
     - All test id for cypress and similar should be written in **`kebab-case**.`
     - Use lowercase letters and separate words with a hyphen.
-    - Example: `add-reservations`
+    - Example: `**add-reservations**`
 
 Makes sure your naming also satisfies the following conditions:
 
