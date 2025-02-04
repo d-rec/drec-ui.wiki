@@ -35,7 +35,7 @@
     - Use lowercase letters and separate words with a hyphen.
     - Example: **`add-reservations`**
 
-Makes sure your naming also satisfies the following conditions:
+**Note**: Makes sure your naming also satisfies the following conditions:
 
 1. **Function names should reflect the function's role**: A function's name should accurately describe what the function does, so that other developers who read your code can understand its purpose and usage at a glance. Avoid vague or misleading names, and choose names that accurately reflect the function's role in the codebase.
 2. **Avoid using ambiguous or overly general names**: Avoid using names that are too generic or abstract, such as "thing", as they don't convey enough information about what the variable or function does.
