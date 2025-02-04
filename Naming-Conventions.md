@@ -30,6 +30,10 @@
     - All enum's names should be written in **`PascalCase`**.
     - Start with an uppercase letter, and capitalize the first letter of each subsequent word.
     - Example: **`Color`**
+9. Test IDs: **`kebab-case`**
+    - All test id for cypress and similar should be written in **`kebab-case**.`
+    - Use lowercase letters and separate words with a hyphen.
+    - Example: `add-reservations`
 
 Makes sure your naming also satisfies the following conditions:
 
