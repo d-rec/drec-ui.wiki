@@ -9,19 +9,19 @@
 3. Class names Interface Names(Js Class Names): **`PascalCase`**
     - All class names should be written in **PascalCase**.
     - Start with an uppercase letter, and capitalize the first letter of each subsequent word.
-    - Example: **CustomerOrder**
+    - Example: **`CustomerOrder`**
 4. CSS class names: **`kebab-case`**
-    - All CSS class names should be written in **`kebab-case**.`
+    - All CSS class names should be written in **`kebab-case`**.
     - Use lowercase letters and separate words with a hyphen.
-    - Example: `**main-layout**`
+    - Example: **`main-layout`**
 5. Variables, props and parameters names: **`camelCase`**
     - All variable names should be written in **`camelCase`**.
     - Start with a lowercase letter, and capitalize the first letter of each subsequent word.
-    - Example: `currentUser`
+    - Example: **`currentUser`**
 6. HTML id attribute: **`kebab-case`**
     - All HTML id attributes should be written in **kebab-case**.
     - Use lowercase letters and separate words with a hyphen.
-    - Example: **customer-name-field**
+    - Example: **`customer-name-field`**
 7. Constants and env variables: **`UPPER_SNAKE_CASE`**
     - All constant's variable names should be written in **UPPER_SNAKE_CASE**.
     - Use uppercase letters and separate words with an underscore.
@@ -31,9 +31,9 @@
     - Start with an uppercase letter, and capitalize the first letter of each subsequent word.
     - Example: **`Color`**
 9. Test IDs: **`kebab-case`**
-    - All test id for cypress and similar should be written in **`kebab-case**.`
+    - All test id for cypress and similar should be written in **`kebab-case`**.
     - Use lowercase letters and separate words with a hyphen.
-    - Example: `**add-reservations**`
+    - Example: **`add-reservations`**
 
 Makes sure your naming also satisfies the following conditions:
 
